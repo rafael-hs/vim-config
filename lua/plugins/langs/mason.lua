@@ -1,5 +1,5 @@
-local elixir = require("elixir")
-local elixirls = require("elixir.elixirls")
+--local elixir = require("elixir")
+--local elixirls = require("elixir.elixirls")
 
 -- Mason Setup
 require("mason").setup({

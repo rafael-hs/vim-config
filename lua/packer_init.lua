@@ -35,9 +35,13 @@ end
 return packer.startup(function(use)
   ---------  THEMES  ---------
   use 'catppuccin/nvim'
-  use 'comfysage/evergarden'
-  use { "RedsXDD/neopywal.nvim", as = "neopywal" }
-  use 'everviolet/nvim'
+  --use 'comfysage/evergarden'
+  --use { "RedsXDD/neopywal.nvim", as = "neopywal" }
+  --use 'everviolet/nvim'
+  --use { 'dasupradyumna/midnight.nvim' }
+  --use 'yashguptaz/calvera-dark.nvim'
+  --use 'Abstract-IDE/Abstract-cs'
+  --use 'pauchiner/pastelnight.nvim'
 
 
   use { "goolord/alpha-nvim", config = function() require("plugins.utils.alpha").setup() end, } -- Dashboard
@@ -69,8 +73,8 @@ return packer.startup(function(use)
   use('MunifTanjim/prettier.nvim')
 
   -- Completion
-  use 'williamboman/mason.nvim'
-  use 'williamboman/mason-lspconfig.nvim'
+  use {'williamboman/mason.nvim', tag = "v1.11.0"}
+  use {'williamboman/mason-lspconfig.nvim', tag = "v1.32.0"}
   -- Completion framework:
   use 'hrsh7th/nvim-cmp' -- autocompletion plugin like a COC
   -- LSP completion source:

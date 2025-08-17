@@ -7,8 +7,8 @@ require('bufferline').setup({
     indicator = {
       icon = '▎',
     },
-    max_name_length = 40,
-    separator_style = 'slant',
+    max_name_length = 50,
+    separator_style = 'thick',
     color_icons = true,
     diagnostics = "nvim_lsp",
     sort_by = 'insert_at_end',
@@ -17,5 +17,5 @@ require('bufferline').setup({
 
 vim.cmd[[
 " Pina a tab
-nnoremap <leader>p <cmd>BufferLineTogglePin<cr> 
+nnoremap <leader>p <cmd>BufferLineTogglePin<cr>
 ]]

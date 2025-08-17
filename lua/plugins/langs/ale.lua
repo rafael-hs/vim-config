@@ -3,8 +3,18 @@ let g:ale_fixers = {
       \  '*': ['remove_trailing_lines', 'trim_whitespace'],
       \ 'javascript': ['eslint'],
       \ 'typescript': ['prettier'],
+      \ 'html': ['prettier'],
+      \ 'css': ['prettier'],
+      \ 'scss': ['prettier'],
+      \ 'json': ['prettier'],
+      \ 'markdown': ['prettier'],
+      \ 'vue': ['prettier'],
+      \ 'angular': ['prettier'],
+      \ 'sass': ['prettier'],
       \ 'elixir': ['mix_format'],
       \ 'go': ['gopls'],
+      \ 'yaml': ['prettier'],
+      \ 'yml': ['prettier'],
       \}
 ]]
 
