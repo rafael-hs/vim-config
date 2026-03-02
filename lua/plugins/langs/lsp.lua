@@ -50,56 +50,9 @@ vim.api.nvim_create_autocmd('LspAttach', {
 ------------------------------------------------ SETUP LSP Configs ----------------------------------------------------
 -----------------------------------------------------------------------------------------------------------------------
 
-local lspconfig = require('lspconfig')
-local capabilities = vim.lsp.protocol.make_client_capabilities() -- Add additional capabilities supported by nvim-cmp
-capabilities = require('cmp_nvim_lsp').default_capabilities(capabilities)
-
--- LSP Diagnostics Options Setup (LUA CONFIG)
-lspconfig.lua_ls.setup({
-  capabilities = capabilities
-})
-
--- LSP Diagnostics Options Setup (RUST CONFIG)
-lspconfig.rust_analyzer.setup {
--- Server-specific settings. See `:help lspconfig-setup`
-  settings = {
-    ['rust-analyzer'] = {},
-  },
-}
-
-local on_attach = function(client, bufnr)
-  print('LSP started for ' .. client.name)
-end
-
--- LSP Diagnostics Options Setup (ELIXIR)
-lspconfig.elixirls.setup({
-    cmd = { "/Users/rafaelhs/.elixir-ls/release/language_server.sh"},
-    capabilities = capabilities,
-    flags = {
-      debounce_text_changes = 300,
-    },
-
-  on_attach = on_attach,
-    settings = {
-      elixirLS = {
-        dialyzerEnabled = true,
-        fetchDeps = true,
-        enableTestLenses = true,
-        suggestSpecs = true,
-      },
-    },
-})
-
--- LSP Diagnostics Options Setup (ERLANG)
-require 'lspconfig'.erlangls.setup{}
-
--- LSP Golang config
-lspconfig.gopls.setup {
-  on_attach = on_attach,
-  capabilities = capabilities,
-  cmd = {"gopls"},
-  filetypes = {"go", "gomod", "gowork", "gotmpl"},
-}
+-- NOTA: As configurações dos LSP servers foram movidas para mason.lua
+-- para centralizar tudo e evitar duplicação. O Mason gerencia tanto a
+-- instalação quanto a configuração dos servers.
 
 -- LSP global config
 local sign = function(opts)

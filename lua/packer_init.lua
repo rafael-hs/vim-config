@@ -33,15 +33,20 @@ end
 
 -- Install plugins
 return packer.startup(function(use)
+  -- Packer can manage itself
+  use 'wbthomason/packer.nvim'
+
   ---------  THEMES  ---------
   use 'catppuccin/nvim'
-  --use 'comfysage/evergarden'
+  use 'comfysage/evergarden'
   --use { "RedsXDD/neopywal.nvim", as = "neopywal" }
   --use 'everviolet/nvim'
   --use { 'dasupradyumna/midnight.nvim' }
   --use 'yashguptaz/calvera-dark.nvim'
   --use 'Abstract-IDE/Abstract-cs'
   --use 'pauchiner/pastelnight.nvim'
+  use 'frenzyexists/aquarium-vim'
+  use 'neanias/everforest-nvim'
 
 
   use { "goolord/alpha-nvim", config = function() require("plugins.utils.alpha").setup() end, } -- Dashboard
@@ -85,9 +90,6 @@ return packer.startup(function(use)
   use 'hrsh7th/cmp-nvim-lsp-signature-help'
   use 'hrsh7th/cmp-path'
   use 'hrsh7th/cmp-cmdline'
-  use 'SirVer/ultisnips'
-  use'quangnguyen30192/cmp-nvim-ultisnips'
-
   -- Formater
   use 'dense-analysis/ale'
 
