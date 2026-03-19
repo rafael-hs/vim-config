@@ -43,6 +43,7 @@ safe_require('plugins.langs.luasnip')
 safe_require('plugins.langs.vim_test')
 
 -- LSP Config (load with protection)
+safe_require('plugins.langs.elixir')
 safe_require('plugins.langs.lsp')
 safe_require('plugins.langs.cmp')
 safe_require('plugins.langs.mason')
