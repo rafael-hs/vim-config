@@ -71,7 +71,7 @@ sign({ name = 'DiagnosticSignInfo', text = '»' })
 vim.diagnostic.config({
   virtual_text = false,
   signs = true,
-  update_in_insert = true,
+  update_in_insert = false,
   underline = false,
   severity_sort = false,
   float = {
@@ -80,10 +80,7 @@ vim.diagnostic.config({
   },
 })
 
-vim.cmd([[
-set signcolumn=yes
-autocmd CursorHold * lua vim.diagnostic.open_float(nil, { focusable = false })
-]])
+vim.cmd([[set signcolumn=yes]])
 
 
 -- Turn global windows with borders

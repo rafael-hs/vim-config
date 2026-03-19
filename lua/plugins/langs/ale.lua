@@ -12,7 +12,7 @@ let g:ale_fixers = {
       \ 'angular': ['prettier'],
       \ 'sass': ['prettier'],
       \ 'elixir': ['mix_format'],
-      \ 'go': ['gopls'],
+      \ 'go': ['gofmt'],
       \ 'yaml': ['prettier'],
       \ 'yml': ['prettier'],
       \}

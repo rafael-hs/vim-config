@@ -37,16 +37,16 @@ return packer.startup(function(use)
   use 'wbthomason/packer.nvim'
 
   ---------  THEMES  ---------
-  use 'catppuccin/nvim'
   use 'comfysage/evergarden'
+  --use 'catppuccin/nvim'
+  --use 'frenzyexists/aquarium-vim'
+  --use 'neanias/everforest-nvim'
   --use { "RedsXDD/neopywal.nvim", as = "neopywal" }
   --use 'everviolet/nvim'
   --use { 'dasupradyumna/midnight.nvim' }
   --use 'yashguptaz/calvera-dark.nvim'
   --use 'Abstract-IDE/Abstract-cs'
   --use 'pauchiner/pastelnight.nvim'
-  use 'frenzyexists/aquarium-vim'
-  use 'neanias/everforest-nvim'
 
 
   use { "goolord/alpha-nvim", config = function() require("plugins.utils.alpha").setup() end, } -- Dashboard
@@ -61,7 +61,6 @@ return packer.startup(function(use)
   }
 
   use 'vim-test/vim-test'
-  use 'honza/vim-snippets' -- snippets for differents languages
 
   --LSP config
   use 'neovim/nvim-lspconfig'
@@ -70,12 +69,8 @@ return packer.startup(function(use)
   use {"elixir-tools/elixir-tools.nvim", tag = "stable", requires = { "nvim-lua/plenary.nvim" }}
   use 'elixir-editors/vim-elixir'
 
-  -- Rust
-  use 'simrat39/rust-tools.nvim'
+  -- JS (formatters handled by ALE)
 
-  -- JS
-  use('jose-elias-alvarez/null-ls.nvim')
-  use('MunifTanjim/prettier.nvim')
 
   -- Completion
   use {'williamboman/mason.nvim', tag = "v1.11.0"}
@@ -115,9 +110,6 @@ return packer.startup(function(use)
   use 'saadparwaiz1/cmp_luasnip'
   use { 'rafamadriz/friendly-snippets' }
 
-  -- For ultisnips users.
-  use 'SirVer/ultisnips'
-  use 'quangnguyen30192/cmp-nvim-ultisnips'
 
 
   -- Search and replace in project

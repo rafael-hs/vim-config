@@ -22,9 +22,7 @@ require("mason-lspconfig").setup({
 local capabilities = vim.lsp.protocol.make_client_capabilities()
 capabilities = require('cmp_nvim_lsp').default_capabilities(capabilities)
 
-local on_attach = function(client, bufnr)
-  print('LSP started for ' .. client.name)
-end
+local on_attach = function(client, bufnr) end
 
 -- Default config applied to all servers
 vim.lsp.config('*', {

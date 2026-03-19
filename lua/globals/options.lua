@@ -3,7 +3,6 @@ local set = vim.opt   -- Set options (global/buffer/windows-scoped)
 
 --syntax enable " enable syntax highglighting
 vim.cmd[[
-syntax on " turn on syntax highlighting
 filetype plugin indent on
 set noshowmode
 ]]
@@ -33,13 +32,12 @@ set.shiftwidth= 2 -- affect amount of indentation
 set.expandtab = true
 
 -- Backup
-g.nobackup = true      -- set no backup file
-g.nowritebackup = true -- set to never save backup
-g.noswapfile = true    -- set no swap file
-g.breakindent = true   -- set every wrappeed line will continue visually indented
-g.smartindent = true   -- set smart indentation
-g.smartcase = true     -- set to be case sensitive when there is capital letter, this need set incserch to work
-g.incserach = true -- set search to be case insensitive
-g.hidden = true -- hide buffers
-g.shortmess = 'c' -- to hide user defined completion message COC plugin
+set.backup = false
+set.writebackup = false
+set.swapfile = false
+set.breakindent = true
+set.smartindent = true
+set.smartcase = true
+set.incsearch = true
+set.hidden = true
 set.conceallevel = 3
